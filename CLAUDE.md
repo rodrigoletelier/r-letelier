@@ -27,6 +27,7 @@ Rodrigo Letelier es administrador en ecoturismo con 10 años de experiencia en m
 - Fuentes: Fraunces (serif, para titulares) e Inter (sans, cuerpo) — vía Google Fonts
 - Imágenes en `/assets/` (webp y jpg)
 - Animaciones CSS suaves, sin librerías externas
+- Favicon (logo RL) en la raíz: favicon.ico, favicon-96x96.png, favicon-192x192.png y apple-touch-icon.png, enlazados en las 4 páginas. Es lo que Google muestra en los resultados. JSON-LD WebSite con nombre "Rodrigo Letelier" en ES y EN
 
 ## Hosting y dominios
 
