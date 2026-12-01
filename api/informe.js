@@ -1,5 +1,6 @@
 const crypto = require('crypto');
 const { runDiagnosis, signResult } = require('./diagnostico.js');
+const { checkBot } = require('./_antibot.js');
 
 const hits = new Map();
 const TGI = require('../assets/tgi-score.js');
@@ -85,6 +86,8 @@ module.exports = async (req, res) => {
   const t = TXT[lang];
   if (!/^[^\s@<>]{1,64}@[^\s@<>]{1,190}\.[a-z]{2,}$/i.test(String(email || ''))) return res.status(400).json({ error: 'email' });
 
+  const bot = await checkBot(req, req.body);
+  if (!bot.ok) return bot.silent ? res.status(200).json({ ok: true }) : res.status(400).json({ error: bot.why });
   const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'x';
   const now = Date.now();
   const recent = (hits.get(ip) || []).filter((x) => now - x < 600000);

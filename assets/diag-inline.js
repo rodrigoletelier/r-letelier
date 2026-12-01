@@ -97,6 +97,7 @@
       mail.hidden = false;
       open.parentNode.hidden = true;
       mail.querySelector('input').focus();
+      if (window.RLAntibot) window.RLAntibot.attach(mail);
       track('diagnostico_report_open', { site: data.host, place: 'home' });
     });
     mail.addEventListener('submit', function (e) {
@@ -105,10 +106,12 @@
       var email = mail.email.value.trim(), b = mail.querySelector('button'), st = mail.querySelector('.di-status');
       b.disabled = true;
       st.textContent = T.sending;
-      fetch('/api/informe', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, url: data.url, lang: en ? 'en' : 'es', speed: speed || null, result: data })
+      (window.RLAntibot ? window.RLAntibot.fields(mail) : Promise.resolve({ t: 0 })).then(function (extra) {
+        return fetch('/api/informe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email, url: data.url, lang: en ? 'en' : 'es', speed: speed || null, result: data, t: extra.t, website: extra.website, token: extra.token })
+        });
       }).then(function (res) {
         if (!res.ok) throw new Error(String(res.status));
         mail.innerHTML = '<p class="di-done">' + esc(T.sent(email)) + '</p>';
@@ -116,6 +119,7 @@
       }).catch(function () {
         b.disabled = false;
         st.textContent = T.sendError;
+        if (window.RLAntibot) window.RLAntibot.reset(mail);
       });
     });
   }
