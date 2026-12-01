@@ -29,7 +29,7 @@ Diagnóstico → Estrategia → Activación → Optimización.
 
 ## Casos
 
-- FlashpackerConnect (Colorado, EE.UU.): planificación, estructura y gestión de campañas de Google Ads para llevar viajeros de EE.UU. a trekkings por el mundo, con conversiones conectadas a reservas online y consultas.
+- FlashpackerConnect (Colorado, EE.UU.): planificación, estructura y gestión de campañas de Google Ads para llevar viajeros de EE.UU. a trekkings por el mundo, y lanzamiento de campañas para nuevos destinos internacionales.
 - Wasai Lodge & Expeditions (Tambopata, Perú): sistema de captación propio para viajeros internacionales.
 - Wildtrip (Chile): +200 operadores turísticos captados para una plataforma de experiencias outdoor.
 
