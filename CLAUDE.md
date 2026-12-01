@@ -18,7 +18,7 @@ Rodrigo Letelier es administrador en ecoturismo con 10 años de experiencia en m
 
 **Mercado**: empresas turísticas en distintos países de Latinoamérica. Trabaja desde Chile pero apunta internacionalmente. Trabaja en español e inglés.
 
-**Clientes actuales**: Wasai Lodge & Expeditions (Tambopata, Perú), Wildtrip (turismo aventura) y FlashpackerConnect (trekkings por el mundo, viajeros de EE.UU.; caso aún no publicado en la web).
+**Clientes actuales**: Wasai Lodge & Expeditions (Tambopata, Perú), Wildtrip (turismo aventura) y FlashpackerConnect (trekkings por el mundo, viajeros de EE.UU.; caso publicado en la web con permiso de Brandon, 01-dic-2026).
 
 ## Stack técnico
 
@@ -57,7 +57,7 @@ Rodrigo Letelier es administrador en ecoturismo con 10 años de experiencia en m
 2. **Problema** — 4 cards sobre fondo verde, cada ícono con su animación suave (comisión que se dibuja, radar que busca, flecha que cae, sol que se apaga y vuelve)
 3. **Soluciones** (#soluciones, beige) — mapa conceptual animado (dónde busca el viajero: Google, redes, IA → tu sitio → reserva directa; cada tarjeta de arriba tiene su animación: búsqueda en Google que se escribe sola, reels con fotos de assets/reels/ (sin fotos de Wasaí ni Wildtrip, que ya salen en Casos) y constelación de Orión para la IA, en assets/solution-bg.js), 3 tarjetas en degradé de color (25-nov-2026): verde oscuro, verde salvia claro y blanca: Adquisición (Google/Meta Ads), Visibilidad (SEO + AEO, id #seo-aeo) y Conversión y tecnología (CRO · Tracking · IA, id #conversion; texto corto, del largo de las otras dos). Se vende como sistema completo, no herramientas sueltas. AEO sin prometer aparecer en la IA (la nota "Un buen posicionamiento ayuda, pero no garantiza…" bajo la cadena se quitó a pedido de Rodrigo, 24-nov-2026); medición ligada al motor de reservas y al equipo comercial, no solo a consultas, cadena "El SEO no pasó de moda. Cambió de forma." (el bloque "Todos los meses / Distintos focos" se movió a una pregunta del FAQ, 25-nov-2026). Bajo el diagrama, "Tu sitio web" y "Reserva directa" van uno debajo del otro, con la insignia animada "Reserva confirmada". Al final de la sección va la caja verde del diagnóstico gratis (#diagnostico, assets/diag-inline.js), que reemplazó al botón "¿Te recomienda la IA?" (25-nov-2026)
 4. **Metodología / Cómo trabajo** (verde) — 4 etapas en línea de tiempo (círculos numerados, sin tarjetas). Debajo, "+ Asesoría constante"
-5. **Casos de éxito** (beige, sin sobretítulo) — Wasai y Wildtrip con fotos reales, logos y link "Visitar [sitio] ↗". FlashpackerConnect pendiente hasta que Brandon lo apruebe (assets flashpacker-* ya en /assets/)
+5. **Casos de éxito** (beige, sin sobretítulo) — FlashpackerConnect (primero), Wasai y Wildtrip con fotos reales, logos y link "Visitar [sitio] ↗". Flashpacker sin cifras: planificación, estructura y gestión de Google Ads, tracking y conversiones (Brandon dio permiso el 01-dic-2026)
 6. **Sobre mí** (verde) — texto + foto de Rodrigo en la cordillera (rodrigo-montana-naranja.jpg)
 7. **Auditoría de campañas** (#auditoria, beige) — texto + 3 pasos en línea vertical y CTA WhatsApp
 8. **FAQ** (verde) — 10 preguntas con acordeón (incluye "¿Qué es el AEO?"). El JSON-LD FAQPage del <head> replica estas preguntas: si cambias una, actualiza ambos
