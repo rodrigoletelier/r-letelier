@@ -1,5 +1,11 @@
 {
   "functions": {
     "api/velocidad.js": { "maxDuration": 60 }
-  }
+  },
+  "redirects": [
+    { "source": "/diagnostico", "destination": "/#diagnostico", "permanent": true },
+    { "source": "/diagnostico/", "destination": "/#diagnostico", "permanent": true },
+    { "source": "/en/diagnostic", "destination": "/en/#diagnostic", "permanent": true },
+    { "source": "/en/diagnostic/", "destination": "/en/#diagnostic", "permanent": true }
+  ]
 }

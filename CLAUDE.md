@@ -34,7 +34,7 @@ Rodrigo Letelier es administrador en ecoturismo con 10 años de experiencia en m
 - **Hosting**: Vercel (cuenta personal de Rodrigo)
 - **Repositorio GitHub**: `r-letelier` (en cuenta personal)
 - **Dominio**: rodrigoletelier.cl (NIC.cl), conectado a Vercel y en producción
-- **Versión en inglés**: publicada en /en/ (incluye /en/diagnostic/)
+- **Versión en inglés**: publicada en /en/. Las antiguas /diagnostico/ y /en/diagnostic/ redirigen (301, en vercel.json) a la caja del diagnóstico en la portada
 
 ## Paleta de colores
 
@@ -99,7 +99,7 @@ Rodrigo Letelier es administrador en ecoturismo con 10 años de experiencia en m
 ## Diagnóstico (Tourism Growth Index)
 
 - Motor de revisión: `api/diagnostico.js`. Velocidad: `api/velocidad.js`. Correo del informe: `api/informe.js`
-- Cálculo del índice (pesos por área, tope de 90 % por área, topes por falta de redes o de contacto, niveles 75/50): **solo en `assets/tgi-score.js`**. Lo usan la portada (`assets/diag-inline.js`), las landings `/diagnostico/` y `/en/diagnostic/`, y el correo. No volver a copiar el cálculo en otro archivo
+- Cálculo del índice (pesos por área, tope de 90 % por área, topes por falta de redes o de contacto, niveles 75/50): **solo en `assets/tgi-score.js`**. Lo usan la portada (`assets/diag-inline.js`, ES y EN) y el correo. Un enlace con `?web=dominio` abre la portada y lanza el diagnóstico solo. No volver a copiar el cálculo en otro archivo
 - Documentación completa para GPT: repo privado `rodrigoletelier/letequinesis`, `docs/claude/respuesta-NN.md`
 
 ## Convenciones de código

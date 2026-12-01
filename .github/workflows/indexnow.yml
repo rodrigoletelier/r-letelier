@@ -22,4 +22,4 @@ jobs:
         run: |
           curl -sS -w '\nHTTP %{http_code}\n' -X POST https://api.indexnow.org/indexnow \
             -H 'Content-Type: application/json; charset=utf-8' \
-            -d '{"host":"www.rodrigoletelier.cl","key":"b9a9813b8f1e4b37932a21e50e01f929","keyLocation":"https://www.rodrigoletelier.cl/b9a9813b8f1e4b37932a21e50e01f929.txt","urlList":["https://www.rodrigoletelier.cl/","https://www.rodrigoletelier.cl/en/","https://www.rodrigoletelier.cl/diagnostico/","https://www.rodrigoletelier.cl/en/diagnostic/","https://www.rodrigoletelier.cl/llms.txt"]}'
+            -d '{"host":"www.rodrigoletelier.cl","key":"b9a9813b8f1e4b37932a21e50e01f929","keyLocation":"https://www.rodrigoletelier.cl/b9a9813b8f1e4b37932a21e50e01f929.txt","urlList":["https://www.rodrigoletelier.cl/","https://www.rodrigoletelier.cl/en/","https://www.rodrigoletelier.cl/llms.txt"]}'
