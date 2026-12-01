@@ -157,4 +157,12 @@
       track('diagnostico_error', { reason: err.message, place: 'home' });
     }).then(function () { btn.disabled = false; });
   });
+
+  var preset = new URLSearchParams(location.search).get('web');
+  if (preset) {
+    form.querySelector('input').value = preset;
+    history.replaceState(null, '', location.pathname + location.hash);
+    form.dispatchEvent(new Event('submit', { cancelable: true }));
+    form.closest('.diag-card').scrollIntoView({ block: 'center' });
+  }
 })();

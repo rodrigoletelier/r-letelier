@@ -1,8 +1,8 @@
 const dns = require('dns').promises;
 const net = require('net');
 
-const UA = 'Mozilla/5.0 (compatible; RLDiagnostico/1.0; +https://www.rodrigoletelier.cl/diagnostico/)';
-const UA_PLAIN = 'RLDiagnostico/1.0 (+https://www.rodrigoletelier.cl/diagnostico/)';
+const UA = 'Mozilla/5.0 (compatible; RLDiagnostico/1.0; +https://www.rodrigoletelier.cl/#diagnostico)';
+const UA_PLAIN = 'RLDiagnostico/1.0 (+https://www.rodrigoletelier.cl/#diagnostico)';
 const MAX_BYTES = 1500000;
 const hits = new Map();
 
