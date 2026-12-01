@@ -501,6 +501,7 @@ h3 { margin-bottom: 12px; font-size: 1.08rem; line-height: 1.25; font-weight: 60
 
 /* === AUDITORÍA === */
 .audit { background: var(--sand); }
+.audit-diag .diag-card { margin: 0 0 clamp(64px, 9vw, 104px); }
 .audit-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 6vw, 80px); align-items: center; }
 .audit-layout h2 { margin-bottom: 18px; }
 .audit-layout h2 span { color: var(--green-500); }
@@ -895,23 +896,6 @@ h3 { margin-bottom: 12px; font-size: 1.08rem; line-height: 1.25; font-weight: 60
           <div class="chain-step is-final"><span class="chain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"/></svg></span><strong>The traveler books with you</strong></div>
         </div>
       </div>
-      <div class="container">
-        <div class="diag-card reveal" id="diagnostic">
-          <div>
-            <p class="eyebrow">Free website check</p>
-            <h2>Is your website ready to <span>sell direct?</span></h2>
-            <p>Enter your lodge, hotel or travel agency website and in under a minute see what it needs so travelers find you and book with you.</p>
-          </div>
-          <div>
-            <form class="diag-form" action="/en/#diagnostic" method="get">
-              <input type="text" name="web" inputmode="url" autocomplete="url" placeholder="yourhotel.com" aria-label="Your website address" required />
-              <button type="submit" class="btn btn-primary">Check my website for free</button>
-            </form>
-            <p class="diag-meta">Free, no sign-up, instant results.</p>
-          </div>
-          <div class="diag-inline" id="diag-inline" hidden aria-live="polite"></div>
-        </div>
-      </div>
     </section>
 
     <section id="servicios" class="section section-dark services">
@@ -1014,6 +998,23 @@ h3 { margin-bottom: 12px; font-size: 1.08rem; line-height: 1.25; font-weight: 60
     </section>
 
     <section id="auditoria" class="section audit">
+      <div class="container audit-diag">
+        <div class="diag-card reveal" id="diagnostic">
+          <div>
+            <p class="eyebrow">Free website check</p>
+            <h2>Is your website ready to <span>sell direct?</span></h2>
+            <p>Enter your lodge, hotel or travel agency website and in under a minute see what it needs so travelers find you and book with you.</p>
+          </div>
+          <div>
+            <form class="diag-form" action="/en/#diagnostic" method="get">
+              <input type="text" name="web" inputmode="url" autocomplete="url" placeholder="yourhotel.com" aria-label="Your website address" required />
+              <button type="submit" class="btn btn-primary">Check my website for free</button>
+            </form>
+            <p class="diag-meta">Free, no sign-up, instant results.</p>
+          </div>
+          <div class="diag-inline" id="diag-inline" hidden aria-live="polite"></div>
+        </div>
+      </div>
       <div class="container audit-layout">
         <div class="reveal">
           <p class="eyebrow eyebrow-dark">Campaign audit</p>
