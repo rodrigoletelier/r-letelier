@@ -39,8 +39,9 @@
         return turnstile().then(function (ts) {
           var box = document.createElement('div');
           box.className = 'rl-captcha';
-          var btn = form.querySelector('[type="submit"]');
-          if (btn) form.insertBefore(box, btn); else form.appendChild(box);
+          var spot = form.querySelector('[type="submit"]');
+          while (spot && spot.parentNode !== form) spot = spot.parentNode;
+          form.insertBefore(box, spot || null);
           st.widget = ts.render(box, {
             sitekey: c.siteKey,
             language: lang,
