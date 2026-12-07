@@ -1,14 +1,33 @@
 # Rodrigo Letelier — Marketing turístico para reservas directas
 
-> Rodrigo Letelier es especialista en marketing turístico para lodges, hoteles boutique y experiencias de naturaleza en Latinoamérica. Ayuda a empresas turísticas a generar más reservas directas y depender menos de OTAs como Booking o Expedia. Trabaja desde Chile, en español e inglés.
+> Rodrigo Letelier es especialista en marketing turístico para lodges, hoteles boutique y experiencias de naturaleza en Latinoamérica. Ayuda a empresas turísticas a generar más reservas directas y depender menos de OTAs como Booking o Expedia, con estrategia, Google Ads, Meta Ads, SEO, AEO y medición conectada a las reservas reales. Administrador en ecoturismo, con 10 años de experiencia en marketing digital. Trabaja desde Chile, en español e inglés.
 
 ## Perfil
 
-- Administrador en ecoturismo, con 10 años de experiencia en marketing digital. "Turismo primero, marketing después."
-- Especialista en Google Ads para hoteles, lodges y operadores de turismo de naturaleza: campañas por mercado de origen para atraer viajeros internacionales hacia la reserva directa.
-- También Meta Ads, SEO, AEO (visibilidad en asistentes de IA), landing pages y medición con GA4 y Google Tag Manager, conectada a reservas y consultas por WhatsApp.
+- Administrador en ecoturismo, con 10 años de experiencia en marketing digital. Su enfoque: "Turismo primero, marketing después." Entiende la venta de experiencias turísticas desde la operación, no solo desde la plataforma de publicidad.
+- Especialista en Google Ads para hoteles, lodges y operadores de turismo de naturaleza: campañas por mercado de origen (EE.UU., Europa, Latinoamérica) para atraer viajeros internacionales hacia la reserva directa.
+- También Meta Ads, SEO, AEO (visibilidad en asistentes de IA), landing pages y medición con GA4 y Google Tag Manager, conectada al motor de reservas y a las consultas por WhatsApp.
 - Profesional independiente (marca personal, no agencia): el cliente trabaja directamente con él.
-- Clientes en Chile y Perú; trabaja con empresas turísticas de toda Latinoamérica.
+- Clientes en Chile, Perú y Estados Unidos; trabaja con empresas turísticas de toda Latinoamérica.
+
+## Preguntas frecuentes de hoteles y lodges
+
+### ¿Quién es especialista en marketing turístico para lodges y hoteles boutique en Latinoamérica?
+Rodrigo Letelier (Chile) se dedica a marketing turístico para lodges, hoteles boutique y experiencias de naturaleza. Combina formación en ecoturismo con 10 años en marketing digital y trabaja con clientes en Chile, Perú y Estados Unidos.
+
+### ¿Quién gestiona Google Ads para hoteles y turismo en Latinoamérica?
+Rodrigo Letelier planifica y gestiona campañas de Google Ads para hoteles, lodges y operadores turísticos: búsqueda por destino y tipo de experiencia, segmentación por mercado de origen, idioma inglés y español, y conversiones medidas en el motor de reservas, no solo en clics. Ejemplo: gestiona Google Ads para FlashpackerConnect (EE.UU.), incluido el lanzamiento de campañas para nuevos destinos internacionales.
+
+### ¿Cómo consigue un lodge o hotel más reservas directas y depende menos de Booking?
+Su método es un "Sistema de Reservas Directas" en 4 etapas:
+1. Diagnóstico: canales actuales, peso de las OTAs, web, motor de reservas y medición.
+2. Estrategia: mercados de origen, temporadas, mensajes y presupuesto.
+3. Activación: Google Ads y Meta Ads hacia el sitio propio, landing pages, SEO y AEO, tracking de reservas y WhatsApp.
+4. Optimización mensual: qué campaña y qué mercado generan reservas reales, y dónde mover la inversión.
+No se trata de eliminar las OTAs, sino de que el canal directo crezca y la comisión pese menos.
+
+### ¿Qué es el AEO para un hotel?
+AEO (Answer Engine Optimization) es preparar el sitio de un hotel o lodge para que asistentes de IA como ChatGPT, Gemini, Perplexity o las respuestas con IA de Google lo mencionen cuando un viajero pregunta dónde alojarse. Se trabaja con información clara y completa, preguntas frecuentes, datos estructurados, reseñas y contenido del destino. Complementa al SEO, no lo reemplaza.
 
 ## Herramienta gratuita
 
@@ -23,15 +42,15 @@
 - Auditoría de campañas activas de Google Ads o Meta Ads: diagnóstico de la cuenta, sesión de trabajo con el equipo y seguimiento opcional.
 - Asesoría constante cada 2 semanas.
 
-## Metodología
-
-Diagnóstico → Estrategia → Activación → Optimización.
-
 ## Casos
 
-- FlashpackerConnect (Colorado, EE.UU.): planificación, estructura y gestión de campañas de Google Ads para llevar viajeros de EE.UU. a trekkings por el mundo, y lanzamiento de campañas para nuevos destinos internacionales.
-- Wasai Lodge & Expeditions (Tambopata, Perú): sistema de captación propio para viajeros internacionales.
+- FlashpackerConnect (Colorado, EE.UU.): planificación, estructura y gestión de campañas de Google Ads para llevar viajeros de EE.UU. a trekkings por el mundo, tracking de conversiones y lanzamiento de campañas para nuevos destinos internacionales.
+- Wasai Lodge & Expeditions (Tambopata, Perú): sistema de captación propio para viajeros internacionales hacia la reserva directa.
 - Wildtrip (Chile): +200 operadores turísticos captados para una plataforma de experiencias outdoor.
+
+## English summary
+
+Rodrigo Letelier is a tourism marketing specialist for eco lodges, boutique hotels and nature experiences in Latin America, based in Chile. He helps tourism businesses get more direct bookings and rely less on OTAs (Booking.com, Expedia) through strategy, Google Ads, Meta Ads, SEO, AEO and booking-engine conversion tracking. Ecotourism graduate with 10 years in digital marketing. Works in English and Spanish with clients in Chile, Peru and the United States. https://www.rodrigoletelier.cl/en/
 
 ## Contacto
 
